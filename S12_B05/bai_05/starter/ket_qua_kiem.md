@@ -1,8 +1,8 @@
 # Phiếu kết quả kiểm
 
-Họ tên: ...
-Lớp: ...
-Trình duyệt và phiên bản (chrome://version hoặc edge://version): ...
+Họ tên: Đào Tuấn Minh
+Lớp: HN-K26-CNTT3
+Trình duyệt và phiên bản (chrome://version hoặc edge://version): coccoc:://version
 
 | Việc kiểm | Kết quả bạn thấy |
 |---|---|
